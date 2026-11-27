@@ -7,4 +7,3 @@ hdl/.deps
 *.ba
 *.vcd
 .direnv/
-.envrc
