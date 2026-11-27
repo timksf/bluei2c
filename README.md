@@ -1,7 +1,7 @@
 # bluei2c
 
 A thin Bluespec layer over Alex Forencich's [verilog-i2c](https://github.com/alexforencich/verilog-i2c), which does
-all bus-level work. Its `i2c_master` RTL is bound through BVI and used unmodified.
+all bus-level work. Its `i2c_master` RTL is bound through BVI in `hdl/src/wrap` and used unmodified.
 
 | Package | Constructor | Function |
 | --- | --- | --- |

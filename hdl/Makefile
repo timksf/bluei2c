@@ -47,7 +47,7 @@ ifneq ("$(wildcard $(CURDIR)/libraries/*/*.mk)", "")
 include $(CURDIR)/libraries/*/*.mk
 endif
 
-VERILOGDIR_EXTRAS += $(abspath ../dep/verilog-i2c/rtl/i2c_master.v)
+include $(CURDIR)/../BlueI2C.mk
 
 # Do not change: Include base makefile
 include $(BSV_TOOLS)/scripts/rules.mk
@@ -55,7 +55,7 @@ include $(BSV_TOOLS)/scripts/rules.mk
 # The BVI master needs Verilog simulation: register master and sequencers against verilog-i2c's i2c_slave.
 bsc_libdir := $(shell $(BSV) -help 2>&1 | sed -n 's/^Bluespec directory: //p')
 rtl_dir    := $(abspath ../dep/verilog-i2c/rtl)
-lib_path   := +:$(CURDIR)/src:$(CURDIR)/test:$(subst $(SPACE),:,$(EXTRA_BSV_LIBS))
+lib_path   := +:$(CURDIR)/test:$(subst $(SPACE),:,$(EXTRA_BSV_LIBS))
 test_build := $(abspath build/test)
 doc_build  := $(abspath build/csr-docs)
 

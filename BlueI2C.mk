@@ -11,7 +11,7 @@ BLUEI2C_BLUECSR_MK := $(firstword $(wildcard $(CURDIR)/libraries/*/BlueCSR.mk) $
 include $(BLUEI2C_BLUECSR_MK)
 BLUEI2C_RTL := $(firstword $(wildcard $(CURDIR)/libraries/verilog-i2c/rtl) $(BLUEI2C_ROOT)/dep/verilog-i2c/rtl)
 
-EXTRA_BSV_LIBS    += $(BLUEI2C_SRC)
+EXTRA_BSV_LIBS    += $(BLUEI2C_SRC) $(BLUEI2C_SRC)/wrap
 VERILOGDIR_EXTRAS += $(BLUEI2C_RTL)/i2c_master.v
 
 $(info Adding BlueI2C from $(BLUEI2C_SRC))
