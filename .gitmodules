@@ -1,0 +1,10 @@
+[submodule "dep/verilog-i2c"]
+	path = dep/verilog-i2c
+	url = https://github.com/alexforencich/verilog-i2c.git
+[submodule "dep/bluecsr"]
+	path = dep/bluecsr
+	url = https://github.com/timksf/bluecsr.git
+[submodule "dep/BSVTools"]
+	path = dep/BSVTools
+	url = https://github.com/timksf/BSVTools.git
+	branch = feature/basic-yosys-support

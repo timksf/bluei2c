@@ -1,0 +1,10 @@
+build/
+hdl/build/
+hdl/include/
+hdl/.deps
+.bsv_tools
+*.bo
+*.ba
+*.vcd
+.direnv/
+.envrc

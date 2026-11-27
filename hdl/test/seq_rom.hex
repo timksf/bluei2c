@@ -1,0 +1,10 @@
+// sequencer test ROM for an 8-bit register target, { op[17:16], register[15:8], data[7:0] }
+0ff01   // write 0x01 to 0xff
+01280   // write 0x80 to 0x12
+10005   // wait 5 ticks
+01240   // write 0x40 to 0x12
+02033   // write 0x33 to 0x20
+20000   // end
+// second sequence at entry 6
+02177   // write 0x77 to 0x21
+20000   // end
